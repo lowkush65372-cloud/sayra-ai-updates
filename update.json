@@ -1,0 +1,21 @@
+{
+  "versionName": "4.5",
+  "versionCode": 36,
+  "releaseDate": "2026-12-30",
+  "minSdk": 26,
+  "apkUrl": "https://github.com/lowkush65372-cloud/sayra-ai-updates/releases/download/v4.5/SayraAI-Premium.apk",
+  "apkSize": 551983,
+  "sha256": "2b3b86292fe7289c4da586e00cbf58d0995ae4a1c680613fe309f97f1224d715",
+  "features": [
+    "Settings me premium App Update section",
+    "GitHub Releases se naya version, release notes aur APK size check",
+    "Naya update available hone par notification aur in-app NEW UPDATE badge",
+    "Progress, cancel aur retry ke saath direct APK download",
+    "SHA-256 checksum + installed app signature verification",
+    "Unknown-source permission flow aur official Android package installer",
+    "Data aur API keys safe; koi silent install nahi"
+  ],
+  "fixes": [
+    "No internet, server error, low storage, wrong size aur tampered APK ke clear messages"
+  ]
+}
