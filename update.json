@@ -1,16 +1,18 @@
 {
-  "versionName": "4.6",
-  "versionCode": 37,
+  "versionName": "4.7",
+  "versionCode": 38,
   "releaseDate": "2026-12-30",
   "minSdk": 26,
-  "apkUrl": "https://github.com/lowkush65372-cloud/sayra-ai-updates/releases/download/v4.6/SayraAI-Premium.apk",
+  "apkUrl": "https://github.com/lowkush65372-cloud/sayra-ai-updates/releases/download/v4.7/SayraAI-Premium.apk",
   "apkSize": 551983,
-  "sha256": "c53a8d49cb4a743eaded6b550eae0912fad4ab1a84c9d504699db5b7783671bc",
+  "sha256": "e3e9b109434104ab52643d9df78e4eaf0edb2396daccd2af94f806ce228ef958",
   "features": [
-    "Stable update signing key path — future APK updates same signature se verify aur install honge",
-    "GitHub Releases publishing workflow: signed APK aur update.json ek command se publish hote hain"
+    "ऐप अपडेट सेक्शन premium Hindi look me: installed version, new version, date, features, fixes aur APK size",
+    "Update notification tap karne par seedha Settings ke App Update section par scroll",
+    "Update check/download/install ka pura flow WhatsApp-style Hinglish status messages ke saath clear"
   ],
   "fixes": [
-    "Build folder clean hone par bhi update signing key safe rehti hai"
+    "Update section ke labels aur status messages ko Hindi me clear kiya",
+    "Reminder: update ke liye current build Android 8.0+ (minSdk 26) par install hota hai; purane API 21-25 ke liye existing voice stack refactor chahiye"
   ]
 }
